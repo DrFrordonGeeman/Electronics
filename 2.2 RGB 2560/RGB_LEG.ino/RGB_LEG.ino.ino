@@ -1,6 +1,3 @@
-//www.elegoo.com
-//2016.12.8
-
 // define pins
 #define BLUE 3
 #define GREEN 5
